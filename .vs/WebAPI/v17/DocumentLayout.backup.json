@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\Neha\\.NET_Samples\\ToDoApplication\\WebAPI\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F3B93ED2-1A7B-4546-8233-88F8C06FF267}|WebAPI.csproj|d:\\neha\\.net_samples\\todoapplication\\webapi\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F3B93ED2-1A7B-4546-8233-88F8C06FF267}|WebAPI.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F3B93ED2-1A7B-4546-8233-88F8C06FF267}|WebAPI.csproj|d:\\neha\\.net_samples\\todoapplication\\webapi\\controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F3B93ED2-1A7B-4546-8233-88F8C06FF267}|WebAPI.csproj|solutionrelative:controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -46,7 +50,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 124,
-          "SelectedChildIndex": 24,
+          "SelectedChildIndex": 17,
           "Children": [
             {
               "$type": "Bookmark",
@@ -118,7 +122,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Neha\\.NET_Samples\\ToDoApplication\\WebAPI\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Neha\\.NET_Samples\\ToDoApplication\\WebAPI\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-08T12:15:32.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Constants.cs",
               "DocumentMoniker": "D:\\Neha\\.NET_Samples\\ToDoApplication\\WebAPI\\Models\\Constants.cs",
               "RelativeDocumentMoniker": "Models\\Constants.cs",
@@ -130,7 +147,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "WebApiConfig.cs",
               "DocumentMoniker": "D:\\Neha\\.NET_Samples\\ToDoApplication\\WebAPI\\App_Start\\WebApiConfig.cs",
               "RelativeDocumentMoniker": "App_Start\\WebApiConfig.cs",
@@ -142,7 +159,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "AppSettings.config",
               "DocumentMoniker": "D:\\Neha\\.NET_Samples\\ToDoApplication\\WebAPI\\AppSettings.config",
               "RelativeDocumentMoniker": "AppSettings.config",
@@ -154,7 +171,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "Global.asax.cs",
               "DocumentMoniker": "D:\\Neha\\.NET_Samples\\ToDoApplication\\WebAPI\\Global.asax.cs",
               "RelativeDocumentMoniker": "Global.asax.cs",
@@ -166,7 +183,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "D:\\Neha\\.NET_Samples\\ToDoApplication\\WebAPI\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
@@ -178,7 +195,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Configuration.cs",
               "DocumentMoniker": "D:\\Neha\\.NET_Samples\\ToDoApplication\\WebAPI\\Migrations\\Configuration.cs",
               "RelativeDocumentMoniker": "Migrations\\Configuration.cs",
@@ -190,7 +207,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "DBCon.cs",
               "DocumentMoniker": "D:\\Neha\\.NET_Samples\\ToDoApplication\\WebAPI\\DBContext\\DBCon.cs",
               "RelativeDocumentMoniker": "DBContext\\DBCon.cs",
@@ -202,20 +219,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "ToDoItemsController.cs",
               "DocumentMoniker": "D:\\Neha\\.NET_Samples\\ToDoApplication\\WebAPI\\Controllers\\ToDoItemsController.cs",
               "RelativeDocumentMoniker": "Controllers\\ToDoItemsController.cs",
               "ToolTip": "D:\\Neha\\.NET_Samples\\ToDoApplication\\WebAPI\\Controllers\\ToDoItemsController.cs",
               "RelativeToolTip": "Controllers\\ToDoItemsController.cs",
-              "ViewState": "AgIAAJYAAACAAgAAAMAhwKAAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKAAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-05T05:34:42.984Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "ToDoItem.cs",
               "DocumentMoniker": "D:\\Neha\\.NET_Samples\\ToDoApplication\\WebAPI\\Models\\ToDoItem.cs",
               "RelativeDocumentMoniker": "Models\\ToDoItem.cs",
