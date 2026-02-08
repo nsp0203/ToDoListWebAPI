@@ -28,7 +28,7 @@ namespace WebAPI.Controllers
                     .Where(x => x.TaskCategory.Equals(inputCategory))
                     .OrderByDescending(x => x.TaskLevel)
                     .ThenByDescending(x => x.AddedDate)
-                    .Select(x => new { x.Id, x.Task, x.TaskDescription, x.AddedDate, x.ModefiedDate, TaskLevel = ((Constants.ItemPriorityLevel)x.TaskLevel).ToString(), Category = ((Constants.ItemCategory)x.TaskCategory).ToString() })
+                    .Select(x => new { x.Id, x.Task, x.TaskDescription, x.AddedDate, x.ModefiedDate, x.isCompleted, TaskLevel = ((Constants.ItemPriorityLevel)x.TaskLevel).ToString(), Category = ((Constants.ItemCategory)x.TaskCategory).ToString() })
                     .ToList();
                 responseHandler = new ResponseHandler { ResponseCode = (int)HttpStatusCode.OK, Message = Task.Count == 0 ? "Items are Not Present" : "Items retrieved Successfully", Data = Task };
                 return Ok(responseHandler);
@@ -157,6 +157,8 @@ namespace WebAPI.Controllers
         #endregion
 
         #region Complete Task
+        [HttpPut]
+        [Route("api/TaskCompleted")]
         public IHttpActionResult TaskCompleted(int id)
         {
             try
