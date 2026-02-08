@@ -1,10 +1,6 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
-using System.Linq;
-using System.Web;
-using System.Web.Mvc;
 
 namespace WebAPI.Models
 {
@@ -24,9 +20,13 @@ namespace WebAPI.Models
         public DateTime? ModefiedDate { get; set; }
 
         [Required(ErrorMessage = "Define the Level of your Task")]
+        [EnumDataType(typeof(Constants.ItemPriorityLevel), ErrorMessage = "Select the Task Level")]
         public int TaskLevel { get; set; }
 
         [Required(ErrorMessage = "Define your Task Category")]
+        [EnumDataType(typeof(Constants.ItemCategory), ErrorMessage = "Enter Proper Category Levels")]
         public int TaskCategory { get; set; }
+
+        public Boolean isCompleted { get; set; }
     }
 }

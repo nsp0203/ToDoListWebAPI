@@ -1,10 +1,7 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.Linq;
 using System.Net;
-using System.Net.Http;
 using System.Web.Http;
-using Microsoft.Ajax.Utilities;
 using WebAPI.DBContext;
 using WebAPI.Models;
 
@@ -148,6 +145,39 @@ namespace WebAPI.Controllers
                     databaseContext.ToDoItems.Remove(Task);
                     databaseContext.SaveChanges();
                     responseHandler = new ResponseHandler { ResponseCode = (int)HttpStatusCode.OK, Message = "Task has been deleted successfully" };
+                }
+                return Ok(responseHandler);
+            }
+            catch (Exception ex)
+            {
+                responseHandler = new ResponseHandler { ResponseCode = (int)HttpStatusCode.InternalServerError, Message = "Exception has been occurred " + ex.Message };
+                return Ok(responseHandler);
+            }
+        }
+        #endregion
+
+        #region Complete Task
+        public IHttpActionResult TaskCompleted(int id)
+        {
+            try
+            {
+                var task = databaseContext.ToDoItems.FirstOrDefault(x => x.Id == id);
+                if (task != null)
+                {
+                    if (task.isCompleted)
+                    {
+                        responseHandler = new ResponseHandler { ResponseCode = (int)HttpStatusCode.OK, Message = "Task is already completed" };
+                    }
+                    else
+                    {
+                        task.isCompleted = true;
+                        databaseContext.SaveChanges();
+                        responseHandler = new ResponseHandler { ResponseCode = (int)HttpStatusCode.OK, Message = "Task has been completed" };
+                    }
+                }
+                else
+                {
+                    responseHandler = new ResponseHandler { ResponseCode = (int)HttpStatusCode.OK, Message = "Task is not available" };
                 }
                 return Ok(responseHandler);
             }
