@@ -1,4 +1,4 @@
-#To Do List Application – .NET Web API
+# To Do List Application – .NET Web API
 A To Do List Web API built using C# .NET that provides backend services for managing tasks. <br/>
 This API supports full CRUD operations, priority levels, categories and is consumed by a React JS frontend. <br/>
 
